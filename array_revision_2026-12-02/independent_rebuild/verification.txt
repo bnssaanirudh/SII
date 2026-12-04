@@ -1,0 +1,1 @@
+112 tasks; 20 paired intervals; 577 hashes; ['run_log.txt', 18727, 19225] ; fresh differing rows 0

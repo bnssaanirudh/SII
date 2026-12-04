@@ -1,0 +1,3 @@
+delta,n_ordered_rotations,n_distinct_test_subjects,calibration_pass_count,calibration_fail_count,heldout_exceedances_among_pass,heldout_exceedances_among_fail,directional_H0_failure_pct,directional_H1_failure_pct,directional_pooled_failure_pct,oracle_pooled_failure_pct
+0.05,56,8,45,11,9,1,1.182,3.704,2.443,1.373
+0.01,56,8,40,16,13,5,0.511,2.718,1.614,1.229

@@ -1,0 +1,27 @@
+{
+  "core_sha256": "394eb1eda32331c678bf2c90fa78a0b135cb2c8ee2176576774dac11b1f04b16",
+  "seed_schedule": "11000..11039",
+  "n_per_seed": 2500,
+  "baseline_errors": 35,
+  "baseline_upper_rank": 1,
+  "n_seeds": 40,
+  "replicate_total_errors": 806,
+  "replicate_total_n": 100000,
+  "replicate_rate": 0.00806,
+  "replicate_median_errors": 19.5,
+  "replicate_max_errors": 35,
+  "long_seed": 11000,
+  "long_errors": 859,
+  "long_n": 100000,
+  "long_rate": 0.00859,
+  "long_cap_hits": 0,
+  "long_first_2500_errors": 35,
+  "pooled_wilson_95": [
+    0.007524395974621492,
+    0.00863339791858671
+  ],
+  "seed_11000_wilson_95": [
+    0.010083614301608899,
+    0.01940765343044365
+  ]
+}

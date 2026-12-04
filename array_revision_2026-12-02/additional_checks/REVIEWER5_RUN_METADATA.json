@@ -1,0 +1,61 @@
+{
+  "scenarios": [
+    [
+      "archived_two_level",
+      [
+        [
+          0.7,
+          0.5
+        ],
+        [
+          0.8,
+          0.2
+        ]
+      ],
+      [
+        0.4
+      ],
+      2500
+    ],
+    [
+      "new_three_level",
+      [
+        [
+          0.65,
+          0.5
+        ],
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.9,
+          0.1
+        ]
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      1500
+    ]
+  ],
+  "deltas": [
+    0.1,
+    0.05,
+    0.01,
+    0.001
+  ],
+  "policies": [
+    "running_max",
+    "oracle",
+    "weak_only",
+    "fixed",
+    "current_evidence"
+  ],
+  "cap": 100000,
+  "archived_rows_exact": true,
+  "total_rows": 80,
+  "censor_total": 0,
+  "duration_seconds": 79.50664236300008
+}

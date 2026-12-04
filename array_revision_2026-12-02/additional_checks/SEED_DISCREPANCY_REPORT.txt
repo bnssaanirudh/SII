@@ -1,0 +1,6 @@
+pinned simulator SHA-256: 394eb1eda32331c678bf2c90fa78a0b135cb2c8ee2176576774dac11b1f04b16
+small H0 delta=.01 seed=11000: errors=35/2500, mean_tau=27.6604
+high-budget seed=2026092130 first 5000: all discrete fields exact; errors=36/5000; float fields within 1e-14
+full high-budget archived count: 794/100000; pooled five-seed count: 4032/500000
+one-sided Binomial(2500, pooled_rate) tail P(X>=35)=0.001618175
+This conditional tail calculation treats the pooled rate as fixed and is diagnostic, not a pre-registered hypothesis test.
