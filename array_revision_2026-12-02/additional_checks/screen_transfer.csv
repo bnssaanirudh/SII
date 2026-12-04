@@ -1,0 +1,5 @@
+delta,screen_pass,folds,above_target,failures,n
+0.01,False,16,5,226,16000
+0.01,True,40,13,678,40000
+0.05,False,11,1,184,11000
+0.05,True,45,9,1184,45000

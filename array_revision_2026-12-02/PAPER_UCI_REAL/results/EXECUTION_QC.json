@@ -1,0 +1,15 @@
+{
+  "data_source": "UCI_FORMAT_DATA_VALIDATED;ORIGIN_REQUIRES_SOURCE_PROVENANCE",
+  "run_mode": "PAPER",
+  "version": "GSL-DIR-CERT-1.0.0-2026-11-15",
+  "config_signature": "183eca4516d5fc17afc6b587fc89708eb139082fe8084d8a44cf91b0ce0ebec9",
+  "complete_tasks": 112,
+  "expected_tasks": 112,
+  "subject_independent_units": 8,
+  "56_fold_publication_protocol": true,
+  "uncensored_claims_prohibited": true,
+  "guarantee_transfer_to_fitted_models_prohibited": true,
+  "no_claim_of_publication_readiness": true,
+  "any_calibration_failed": true,
+  "any_censoring": true
+}
